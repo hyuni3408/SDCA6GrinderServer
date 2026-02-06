@@ -1,0 +1,438 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="00.App">
+      <UniqueIdentifier>{40893bd1-2904-4d38-9a05-7a4a6b4aeb35}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.FormView">
+      <UniqueIdentifier>{5340949f-a93a-4287-8499-2cad9d1bb289}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.Event">
+      <UniqueIdentifier>{a3034960-6896-4387-a2c8-1a3b6ed2b9c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04.Define">
+      <UniqueIdentifier>{26af3321-1dba-48e3-8e20-6e6559a7ecd8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="05.Seq">
+      <UniqueIdentifier>{adb35e1f-3019-4914-80d0-d32dec799ffc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="05.Seq\Long">
+      <UniqueIdentifier>{86db56bf-3e7f-4df2-ad20-a9ab82590275}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="05.Seq\Short">
+      <UniqueIdentifier>{2ee4e4b6-3655-49eb-b89e-837022afbeb1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03.GraphView">
+      <UniqueIdentifier>{7a2f8a3d-888a-497e-94f9-08d127b96fc3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.Event\MVsol">
+      <UniqueIdentifier>{59ddc79d-a2bd-4bbf-9856-a08d4fd5b4bd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.Event\Master">
+      <UniqueIdentifier>{caaa8403-7648-4afb-bdd5-0ea262413565}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03.GraphView\Class">
+      <UniqueIdentifier>{8f89d99f-9aff-441a-b434-e1a9e16764e5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.FormView\Graph">
+      <UniqueIdentifier>{0a5f0fdc-e6d6-4c2e-a61e-43b54fdb6532}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.Event\Sokcet">
+      <UniqueIdentifier>{26784d38-6483-4dda-9802-791e1b12c6b0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.Event\LightControl">
+      <UniqueIdentifier>{27f32965-a458-4b3d-a4d5-17733120f052}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\06.Util">
+      <UniqueIdentifier>{7992544d-10b1-49b0-9707-0bd9919fa516}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="06.Dbg">
+      <UniqueIdentifier>{2be7a605-f619-4d18-8863-57638ca34f9e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.FormView\DefectReview">
+      <UniqueIdentifier>{5c499405-1430-4e78-8955-e9c232c5067b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="07.Util">
+      <UniqueIdentifier>{4d23e1eb-78a8-469d-94c4-80479dcd89ef}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="08.ThumbnailView">
+      <UniqueIdentifier>{b1a411bb-1ff5-4089-a6ce-d72d4f806bc9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="09.Ctrl">
+      <UniqueIdentifier>{5432c6d6-7d16-4e5f-8a99-7b8a42c66ac0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="stdafx.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="SDCA3GrindServer.h">
+      <Filter>00.App</Filter>
+    </ClInclude>
+    <ClInclude Include="FormViewMain.h">
+      <Filter>01.FormView</Filter>
+    </ClInclude>
+    <ClInclude Include="SequenceLong.h">
+      <Filter>05.Seq\Long</Filter>
+    </ClInclude>
+    <ClInclude Include="SequenceShort.h">
+      <Filter>05.Seq\Short</Filter>
+    </ClInclude>
+    <ClInclude Include="GraphView.h">
+      <Filter>03.GraphView</Filter>
+    </ClInclude>
+    <ClInclude Include="DeviceMVSolRS232C.h">
+      <Filter>02.Event\MVsol</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\CtrlButtonST.h">
+      <Filter>소스 파일\06.Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\CtrlGradientButton.h">
+      <Filter>소스 파일\06.Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\CtrlLabel.h">
+      <Filter>소스 파일\06.Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\TextProgressCtrl.h">
+      <Filter>소스 파일\06.Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\Util.h">
+      <Filter>소스 파일\06.Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\UtilCommFuncFile.h">
+      <Filter>소스 파일\06.Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\UtilCommon.h">
+      <Filter>소스 파일\06.Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\UtilModel.h">
+      <Filter>소스 파일\06.Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\UtilStringManager.h">
+      <Filter>소스 파일\06.Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\UtilTime.h">
+      <Filter>소스 파일\06.Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\VisionSvcFileCleaner.h">
+      <Filter>소스 파일\06.Util</Filter>
+    </ClInclude>
+    <ClInclude Include="EventHandlerMain.h">
+      <Filter>02.Event\Master</Filter>
+    </ClInclude>
+    <ClInclude Include="CGraphDev.h">
+      <Filter>03.GraphView\Class</Filter>
+    </ClInclude>
+    <ClInclude Include="CFormViewGraph.h">
+      <Filter>01.FormView\Graph</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalDefine.h">
+      <Filter>04.Define</Filter>
+    </ClInclude>
+    <ClInclude Include="CSocketHandler.h">
+      <Filter>02.Event\Sokcet</Filter>
+    </ClInclude>
+    <ClInclude Include="CLightHandler.h">
+      <Filter>02.Event\LightControl</Filter>
+    </ClInclude>
+    <ClInclude Include="MVSolTrigger.h">
+      <Filter>02.Event\MVsol</Filter>
+    </ClInclude>
+    <ClInclude Include="Dbg\dbg.h">
+      <Filter>06.Dbg</Filter>
+    </ClInclude>
+    <ClInclude Include="TcpPacket.h">
+      <Filter>02.Event\Sokcet</Filter>
+    </ClInclude>
+    <ClInclude Include="FormViewDefectReview.h">
+      <Filter>01.FormView\DefectReview</Filter>
+    </ClInclude>
+    <ClInclude Include="SimpleFtp.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\UtilPCState.h">
+      <Filter>07.Util</Filter>
+    </ClInclude>
+    <ClInclude Include="ModelCtrl.h">
+      <Filter>02.Event\Master</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\UtilErrLog.h">
+      <Filter>07.Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\UtilLog.h">
+      <Filter>07.Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Def_Error.h">
+      <Filter>04.Define</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\MVCriticalSection.h">
+      <Filter>07.Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\MVCsvFile.h">
+      <Filter>07.Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\MVTime.h">
+      <Filter>07.Util</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\MVEdit.h">
+      <Filter>09.Ctrl</Filter>
+    </ClInclude>
+    <ClInclude Include="Util\MVDateTimeCtrl.h">
+      <Filter>07.Util</Filter>
+    </ClInclude>
+    <ClInclude Include="InspectDefine.h">
+      <Filter>04.Define</Filter>
+    </ClInclude>
+    <ClInclude Include="FormViewTop.h">
+      <Filter>01.FormView</Filter>
+    </ClInclude>
+    <ClInclude Include="Def_stringConv.h">
+      <Filter>04.Define</Filter>
+    </ClInclude>
+    <ClInclude Include="App_DefectManager.h">
+      <Filter>00.App</Filter>
+    </ClInclude>
+    <ClInclude Include="SDCA3GrindServer_Extern.h">
+      <Filter>00.App</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="SDCA3GrindServer.cpp">
+      <Filter>00.App</Filter>
+    </ClCompile>
+    <ClCompile Include="FormViewMain.cpp">
+      <Filter>01.FormView</Filter>
+    </ClCompile>
+    <ClCompile Include="SequenceLong.cpp">
+      <Filter>05.Seq\Long</Filter>
+    </ClCompile>
+    <ClCompile Include="SequenceShort.cpp">
+      <Filter>05.Seq\Short</Filter>
+    </ClCompile>
+    <ClCompile Include="GraphView.cpp">
+      <Filter>03.GraphView</Filter>
+    </ClCompile>
+    <ClCompile Include="DeviceMVSolRS232C.cpp">
+      <Filter>02.Event\MVsol</Filter>
+    </ClCompile>
+    <ClCompile Include="Util\CtrlButtonST.cpp">
+      <Filter>소스 파일\06.Util</Filter>
+    </ClCompile>
+    <ClCompile Include="Util\CtrlGradientButton.cpp">
+      <Filter>소스 파일\06.Util</Filter>
+    </ClCompile>
+    <ClCompile Include="Util\CtrlLabel.cpp">
+      <Filter>소스 파일\06.Util</Filter>
+    </ClCompile>
+    <ClCompile Include="Util\TextProgressCtrl.cpp">
+      <Filter>소스 파일\06.Util</Filter>
+    </ClCompile>
+    <ClCompile Include="Util\Util.cpp">
+      <Filter>소스 파일\06.Util</Filter>
+    </ClCompile>
+    <ClCompile Include="Util\UtilCommFuncFile.cpp">
+      <Filter>소스 파일\06.Util</Filter>
+    </ClCompile>
+    <ClCompile Include="Util\UtilCommon.cpp">
+      <Filter>소스 파일\06.Util</Filter>
+    </ClCompile>
+    <ClCompile Include="Util\UtilModel.cpp">
+      <Filter>소스 파일\06.Util</Filter>
+    </ClCompile>
+    <ClCompile Include="Util\UtilStringManager.cpp">
+      <Filter>소스 파일\06.Util</Filter>
+    </ClCompile>
+    <ClCompile Include="Util\UtilTime.cpp">
+      <Filter>소스 파일\06.Util</Filter>
+    </ClCompile>
+    <ClCompile Include="Util\VisionSvcFileCleaner.cpp">
+      <Filter>소스 파일\06.Util</Filter>
+    </ClCompile>
+    <ClCompile Include="EventHandlerMain.cpp">
+      <Filter>02.Event\Master</Filter>
+    </ClCompile>
+    <ClCompile Include="CGraphDev.cpp">
+      <Filter>03.GraphView\Class</Filter>
+    </ClCompile>
+    <ClCompile Include="CFormViewGraph.cpp">
+      <Filter>01.FormView\Graph</Filter>
+    </ClCompile>
+    <ClCompile Include="CSocketHandler.cpp">
+      <Filter>02.Event\Sokcet</Filter>
+    </ClCompile>
+    <ClCompile Include="CLightHandler.cpp">
+      <Filter>02.Event\LightControl</Filter>
+    </ClCompile>
+    <ClCompile Include="MVSolTrigger.cpp">
+      <Filter>02.Event\MVsol</Filter>
+    </ClCompile>
+    <ClCompile Include="Dbg\Dbg.cpp">
+      <Filter>06.Dbg</Filter>
+    </ClCompile>
+    <ClCompile Include="TcpPacket.cpp">
+      <Filter>02.Event\Sokcet</Filter>
+    </ClCompile>
+    <ClCompile Include="FormViewDefectReview.cpp">
+      <Filter>01.FormView\DefectReview</Filter>
+    </ClCompile>
+    <ClCompile Include="SimpleFtp.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="Util\UtilPCState.cpp">
+      <Filter>07.Util</Filter>
+    </ClCompile>
+    <ClCompile Include="ModelCtrl.cpp">
+      <Filter>02.Event\Master</Filter>
+    </ClCompile>
+    <ClCompile Include="Util\UtilErrLog.cpp">
+      <Filter>07.Util</Filter>
+    </ClCompile>
+    <ClCompile Include="Util\UtilLog.cpp">
+      <Filter>07.Util</Filter>
+    </ClCompile>
+    <ClCompile Include="Util\MVCsvFile.cpp">
+      <Filter>07.Util</Filter>
+    </ClCompile>
+    <ClCompile Include="Util\MVTime.cpp">
+      <Filter>07.Util</Filter>
+    </ClCompile>
+    <ClCompile Include="Util\MVEdit.cpp">
+      <Filter>09.Ctrl</Filter>
+    </ClCompile>
+    <ClCompile Include="Util\MVDateTimeCtrl.cpp">
+      <Filter>07.Util</Filter>
+    </ClCompile>
+    <ClCompile Include="FormViewTop.cpp">
+      <Filter>01.FormView</Filter>
+    </ClCompile>
+    <ClCompile Include="App_DefectManager.cpp">
+      <Filter>00.App</Filter>
+    </ClCompile>
+    <ClCompile Include="SDCA3GrindServer_Extern.cpp">
+      <Filter>00.App</Filter>
+    </ClCompile>
+    <ClCompile Include="FormViewDefectReview_DefectInfo.cpp">
+      <Filter>01.FormView\DefectReview</Filter>
+    </ClCompile>
+    <ClCompile Include="FormViewDefectReview_CcutInfo.cpp">
+      <Filter>01.FormView\DefectReview</Filter>
+    </ClCompile>
+    <ClCompile Include="FormViewDefectReview_GrindDistInfo.cpp">
+      <Filter>01.FormView\DefectReview</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="SDCA3GrindServer.rc">
+      <Filter>리소스 파일</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="res\SDCA3GrindServer.rc2">
+      <Filter>리소스 파일</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="res\RavidMainFrame.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\CAM_ICON_20.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\favicon.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\GEAR_ICON_20.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\LedGreen.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\LedNone.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\LIGHT_ICON_20.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\LIGHT_ICON_28.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\LOG_ICON_28.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\LOG_ICON_28_DEV.png">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\LOGIN_ICON_28.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\RECIPE_ICON_28.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\RECIPE_ICON_28_DEV.png">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\START_DEV.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\START_ICON__28.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\START_ICON_28_DEV.png">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\STOP_ICON_28.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\STOP_ICON_28_DEV.bmp">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\STOP_ICON_28_DEV.png">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\SYSTEM_ICON_28.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\SYSTEM_ICON_28_DEV.png">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\TEACHING_ICON_20.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\USER_ICON_28_DEV.png">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\USER_ICON_DEV_28.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\USER_ICON_ENG_28.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\USER_ICON_OP_28.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="res\USER_ICON_WHITE_28.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+  </ItemGroup>
+</Project>
